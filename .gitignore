@@ -1,0 +1,53 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# dotnet tools / local config
+.config/dotnet-tools.json
+
+# ASP.NET Core
+wwwroot/lib/
+
+# Secrets (keep local)
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/secrets.json
+**/*secrets*.json
+
+# User secrets (Windows)
+%APPDATA%/Microsoft/UserSecrets/
+
+# Test results / coverage
+TestResults/
+coverage/
+coverage.cobertura.xml
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+

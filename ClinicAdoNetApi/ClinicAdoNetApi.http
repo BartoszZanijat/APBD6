@@ -1,0 +1,44 @@
+@baseUrl = http://localhost:5299
+
+### List appointments (all)
+GET {{baseUrl}}/api/appointments
+
+### List appointments (filtered)
+GET {{baseUrl}}/api/appointments?status=Scheduled&patientLastName=Kowalska
+
+### Get appointment details
+GET {{baseUrl}}/api/appointments/1
+
+### Create appointment
+POST {{baseUrl}}/api/appointments
+Content-Type: application/json
+
+{
+  "idPatient": 1,
+  "idDoctor": 2,
+  "appointmentDate": "2026-05-20T10:30:00Z",
+  "reason": "Control visit"
+}
+
+### Update appointment
+PUT {{baseUrl}}/api/appointments/1
+Content-Type: application/json
+
+{
+  "idPatient": 1,
+  "idDoctor": 1,
+  "appointmentDate": "2026-05-22T12:00:00Z",
+  "status": "Scheduled",
+  "reason": "Rescheduled cardiology consultation",
+  "internalNotes": "Patient asked for a later hour."
+}
+
+### Delete appointment
+DELETE {{baseUrl}}/api/appointments/2
+
+@ClinicAdoNetApi_HostAddress = http://localhost:5299
+
+GET {{ClinicAdoNetApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
